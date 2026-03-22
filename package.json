@@ -1,5 +1,5 @@
 {
-  "name": "env-audit",
+  "name": "@zacharylyonstx/env-audit",
   "version": "1.0.0",
   "description": "Audit environment variables. Find missing .env entries, exposed secrets, and security risks.",
   "main": "index.js",
@@ -42,5 +42,8 @@
     "index.js",
     "LICENSE",
     "README.md"
-  ]
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
