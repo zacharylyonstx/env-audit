@@ -1,0 +1,46 @@
+{
+  "name": "env-audit",
+  "version": "1.0.0",
+  "description": "Audit environment variables. Find missing .env entries, exposed secrets, and security risks.",
+  "main": "index.js",
+  "bin": {
+    "env-audit": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "security",
+    "env",
+    "dotenv",
+    "secrets",
+    "audit",
+    "cli",
+    "environment-variables",
+    "developer-tools",
+    "devops",
+    "cicd",
+    "secret-detection",
+    "hardcoded-secrets"
+  ],
+  "author": "Zachary Lyons",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zacharylyonstx/env-audit.git"
+  },
+  "homepage": "https://github.com/zacharylyonstx/env-audit#readme",
+  "bugs": {
+    "url": "https://github.com/zacharylyonstx/env-audit/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "index.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
